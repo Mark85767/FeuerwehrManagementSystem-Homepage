@@ -45,7 +45,7 @@ function h(string $wert): string
 </head>
 <body>
 <header class="site-header">
-    <nav class="navbar navbar-expand-lg container" aria-label="Hauptnavigation">
+    <nav class="navbar navbar-expand-xl container" aria-label="Hauptnavigation">
         <a class="navbar-brand d-flex align-items-center gap-2" href="index.php#start">
             <img src="assets/fms-logo.png" alt="" width="42" height="42">
             <span>FeuerwehrManagementSystem</span>
@@ -56,6 +56,7 @@ function h(string $wert): string
         <div class="collapse navbar-collapse" id="hauptmenue">
             <div class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
                 <a class="nav-link" href="index.php#funktionen">Funktionen</a>
+                <a class="nav-link" href="anleitung.php">Anleitung</a>
                 <a class="btn btn-fw ms-lg-2" href="index.php#zugang">Zugang anfragen</a>
                 <a class="btn btn-fw-outline ms-lg-2" href="<?= h(FMS_MITGLIEDERPOTAL_URL) ?>">Mitgliederportal</a>
                 <a class="btn btn-fw-outline ms-lg-2" href="<?= h(FMS_ANMELDE_URL) ?>">Anmelden</a>
