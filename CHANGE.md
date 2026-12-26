@@ -8,6 +8,7 @@ Alle nennenswerten Änderungen an der Homepage werden hier festgehalten. Neueste
 - Umlaute (z. B. im Ort der Betreiberanschrift) wurden teils falsch dargestellt: UTF-8 wird jetzt per `Content-Type`-Header und `AddDefaultCharset` erzwungen; `h()` wandelt Werte in Windows-1252 nach UTF-8.
 
 ### Geändert
+- Anleitung: Kapitel „Getränke und Abrechnung“ deutlich ausführlicher, mit eigenen Abschnitten zu Getränkespenden und Bestellplanung sowie zu Einrichtung, Abrechnen, Einkauf, Lager, Kasse und Auswertung.
 - Das Menü klappt jetzt schon unter 1200 px Breite ein, damit es auf Tablets nicht über den Rand läuft.
 
 ### Hinzugefügt
