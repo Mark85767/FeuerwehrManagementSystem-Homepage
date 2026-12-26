@@ -11,6 +11,8 @@ Alle nennenswerten Änderungen an der Homepage werden hier festgehalten. Neueste
 - Das Menü klappt jetzt schon unter 1200 px Breite ein, damit es auf Tablets nicht über den Rand läuft.
 
 ### Hinzugefügt
+- Anleitung: Zwei-Faktor-Anmeldung im Mitgliederportal (Warum, Einrichten, Anmelden, Ausschalten, Zurücksetzen durch die Verwaltung).
+- Anleitung um neue FMS-Funktionen ergänzt: Getränkebuchung im Portal, Übungsmeldung, Führerschein-Upload und -Export, Exporte, Getränkespenden, Bestellungen, Rechnungen, Inventur und Storno, Statistik „Externe Apps“, Hilfe-Menü.
 - Bedienungsanleitung (`anleitung.php`) mit Inhaltsverzeichnis und Sprungmarken, erreichbar über den Menüpunkt „Anleitung“; in der Sitemap eingetragen.
 - Funktionskarte „Single Sign-On für eigene Apps“ (Anbindung eigener Apps, Anmeldung zentral über das Mitgliederportal) auf der Startseite.
 - Suchmaschinenoptimierung (#11): `robots.txt` und `sitemap.xml` (dynamisch über `robots.php`/`sitemap.php`), Canonical-Links, Open-Graph-/Twitter-Metadaten, JSON-LD (WebSite, SoftwareApplication), `theme-color`, Apple-Touch-Icon und Logo-Alt-Text. Neue optionale Konstante `FMS_HOMEPAGE_URL`.
