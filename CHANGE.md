@@ -14,6 +14,8 @@ Alle nennenswerten Änderungen an der Homepage werden hier festgehalten. Neueste
 - Das Menü klappt jetzt schon unter 1200 px Breite ein, damit es auf Tablets nicht über den Rand läuft.
 
 ### Hinzugefügt
+- Startseite: Funktionskarten „Ausbildungsplanung“ und „Atemschutzbuch“.
+- Anleitung: Kapitel „Atemschutz, Ausbildung und Lehrgänge“ ausführlicher, mit eigenen Abschnitten zu Atemschutzbuch, Ausbildungsplanung und Lehrgängen samt Sprungmarken.
 - Anleitung: Zwei-Faktor-Anmeldung im Mitgliederportal (Warum, Einrichten, Anmelden, Ausschalten, Zurücksetzen durch die Verwaltung).
 - Anleitung um neue FMS-Funktionen ergänzt: Getränkebuchung im Portal, Übungsmeldung, Führerschein-Upload und -Export, Exporte, Getränkespenden, Bestellungen, Rechnungen, Inventur und Storno, Statistik „Externe Apps“, Hilfe-Menü.
 - Bedienungsanleitung (`anleitung.php`) mit Inhaltsverzeichnis und Sprungmarken, erreichbar über den Menüpunkt „Anleitung“; in der Sitemap eingetragen.
