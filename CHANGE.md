@@ -8,7 +8,7 @@ Alle nennenswerten Änderungen an der Homepage werden hier festgehalten. Neueste
 - Umlaute (z. B. im Ort der Betreiberanschrift) wurden teils falsch dargestellt: UTF-8 wird jetzt per `Content-Type`-Header und `AddDefaultCharset` erzwungen; `h()` wandelt Werte in Windows-1252 nach UTF-8.
 
 ### Geändert
-- Anleitung auf den Stand des FMS vom 29.12.2026 gebracht: Seite „Monitor-Konfiguration“ (Seiten ziehen, Allgemeine Einstellungen, DWD-Warnzelle, Zeiträume für Waldbrand- und Graslandfeuerindex, Nachrichten), gemeinsame Getränkeabrechnung zweier Einheiten, Hinweise an den Getränkesorten, Überstellung mit Code als PDF.
+- Anleitung auf den Stand des FMS vom 29.12.2026 gebracht: Seite „Monitor-Konfiguration“ (Seiten ziehen, Allgemeine Einstellungen, DWD-Warnzelle, Zeiträume für Waldbrand- und Graslandfeuerindex, Nachrichten), gemeinsame Getränkeabrechnung zweier Einheiten, Hinweise an den Getränkesorten, Überstellung mit Code als PDF, Details unter „Einsätze & Übungen“ im Mitgliederportal, Speicherlimit je Einheit.
 - Anleitung: Kapitel „Karte, Hydranten und Objekte“, „Dokumente und E-Mail“ und „Verwaltung“ deutlich ausführlicher, je Modul ein eigener Abschnitt mit Sprungmarken aus den Übersichtstabellen und dem Inhaltsverzeichnis.
 - Anleitung: Kapitel „Getränke und Abrechnung“ deutlich ausführlicher, mit eigenen Abschnitten zu Getränkespenden und Bestellplanung sowie zu Einrichtung, Abrechnen, Einkauf, Lager, Kasse und Auswertung.
 - Das Menü klappt jetzt schon unter 1200 px Breite ein, damit es auf Tablets nicht über den Rand läuft.
